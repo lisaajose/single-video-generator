@@ -1,0 +1,14 @@
+{
+  "run_id": 1764950327,
+  "backend": "hf_text_to_image_panzoom",
+  "prompt_raw": "a cat playing piano on a stage",
+  "style": "cartoon",
+  "camera_angle": "side view",
+  "duration_requested_sec": 5,
+  "duration_target_sec": 5,
+  "fps": 4,
+  "full_prompt": "a cat playing piano on a stage, in a cartoon style, filmed from a side view camera angle, highly detailed, high quality, coherent scene",
+  "image_model": "black-forest-labs/FLUX.1-Krea-dev",
+  "video_path": "outputs\\video_1764950327.mp4",
+  "timestamp": 1764950327
+}

@@ -1,0 +1,14 @@
+{
+  "run_id": 1764950881,
+  "backend": "hf_text_to_image_panzoom",
+  "prompt_raw": "A futuristic humanoid robot in a neon-lit alley at night, close-up portrait shot, head and shoulders visible, robot's face clearly visible and centered, cinematic lighting, glowing neon reflections, highly detailed and coherent",
+  "style": "cinematic",
+  "camera_angle": "wide-angle shot",
+  "duration_requested_sec": 5,
+  "duration_target_sec": 5,
+  "fps": 4,
+  "full_prompt": "A futuristic humanoid robot in a neon-lit alley at night, close-up portrait shot, head and shoulders visible, robot's face clearly visible and centered, cinematic lighting, glowing neon reflections, highly detailed and coherent, in a cinematic style, filmed from a wide-angle shot camera angle, highly detailed, high quality, coherent scene",
+  "image_model": "black-forest-labs/FLUX.1-Krea-dev",
+  "video_path": "outputs\\video_1764950881.mp4",
+  "timestamp": 1764950881
+}

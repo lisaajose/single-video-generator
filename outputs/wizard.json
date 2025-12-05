@@ -1,0 +1,14 @@
+{
+  "run_id": 1764950993,
+  "backend": "hf_text_to_image_panzoom",
+  "prompt_raw": "A wizard casting a glowing blue spell, close-up shot, wizard's face clearly visible and centered, magical particles floating around, cinematic fantasy lighting, highly detailed and coherent",
+  "style": "cinematic",
+  "camera_angle": "front view",
+  "duration_requested_sec": 5,
+  "duration_target_sec": 5,
+  "fps": 4,
+  "full_prompt": "A wizard casting a glowing blue spell, close-up shot, wizard's face clearly visible and centered, magical particles floating around, cinematic fantasy lighting, highly detailed and coherent, in a cinematic style, filmed from a front view camera angle, highly detailed, high quality, coherent scene",
+  "image_model": "black-forest-labs/FLUX.1-Krea-dev",
+  "video_path": "outputs\\video_1764950993.mp4",
+  "timestamp": 1764950993
+}
